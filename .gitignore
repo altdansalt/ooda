@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+thoughts.db
+thoughts.db-journal
+.venv/
